@@ -1,0 +1,10 @@
+﻿{
+  "manifest_version": 3,
+  "name": "網頁文章轉 Markdown",
+  "version": "1.0",
+  "description": "一鍵擷取網頁正文並儲存為 Markdown",
+  "permissions": ["scripting", "activeTab", "downloads"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
